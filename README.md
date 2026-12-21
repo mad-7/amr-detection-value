@@ -5,7 +5,6 @@ actions**: generic failure handling (C1: heartbeat watchdog and no-progress time
 the attacks (C2). Only the trigger differs. This repository holds the simulator, the experiment designs, the analysis
 plans fixed before each run, the analyses and the paper draft.
 
-**Status:** research draft, not yet submitted.
 
 ## Main findings (confirmatory run, 40 new seeds; `docs/h2/h2_confirmatory_results.md`)
 
